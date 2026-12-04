@@ -588,7 +588,7 @@ async function make0(kind,o){
  JOB.state='done';const showing=$('#dlg').open&&$('#pgt');finishSet(set,!!showing);JOB.setId=set.id;JOB.n=set.items.length;renderJob();
 }
 /* 予定タスクへの依頼(ページを閉じても作られる)。ボタンで Claude Code のタスクをすぐ起動する */
-const TRIG='trig_0171pGH2WDrQ9Fw6Y5myJhsV';
+const TRIG='trig_016eB82bQUJB5ay2QRGR2mFG';
 const fireFail=st=>`自動では起動できませんでした(${esc(st)})。Claude アプリの「スケジュール済みタスク」で「数学問題作成」を開き、「今すぐ実行」を押してください。依頼は保存されています。`;
 async function fireTask(){
  const m=await window.claude?.use?.('mcp');if(!m)return'接続機能が使えません';
